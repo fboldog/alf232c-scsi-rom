@@ -1,0 +1,57 @@
+Platform: BlueSCSI (Pico2/W)
+FW Version: 2026.08.17-rel Aug 17 2026 16:08:16
+Flash chip size: 4096 kB
+=== Bootloader Log ===
+[0ms] Bootloader version: Aug 17 2026 16:08:02 BlueSCSI
+[0ms] Looking for firmware: BlueSCSI_Pico_2_DaynaPORT*.bin
+[208ms] Bootloader continuing to main firmware
+=== End Bootloader Log ===
+Reclock Pico 2/2W based boards to standardized speed
+Initial Clock set to 150MHz
+Reclocking the MCU to 155MHz
+Setting the SDIO clock to 26MHz
+After reclocking, system reports clock set to 155MHz
+ 
+=== SD Card Info ===
+SD card detected, exFAT volume size: 30555 MB
+SD Name: JB1Q5, MID: 0x1B (Samsung), OID: "SM" (0x53 0x4D)
+-- SpeedGrade = TurboMax
+Speed grade set to TurboMax reclocking system
+Initial Clock set to 155MHz
+Reclocking the MCU to 250MHz
+Setting the SDIO clock to 50MHz
+After reclocking, system reports clock set to 250MHz
+======== Reinitializing BlueSCSI after reclock ========
+[629ms] -- Debug = Yes
+[629ms] 
+[629ms] === Global Config ===
+[629ms] Reading configuration from bluescsi.ini
+[630ms] -- SpeedGrade = TurboMax
+[631ms] 
+[631ms] === Finding images ===
+[659ms] === Finding images in / ===
+[659ms] DBG -- Using block size, 512 from filename: HD1_512.hda
+[660ms] == Opening /HD1_512.hda for ID:1 LUN:0
+[660ms] DBG ---- Image file is contiguous, SD card sectors 10240 to 12593151
+[661ms] ---- Configuring as disk drive
+[662ms] DBG ---- Geometry set from image size: SectorsPerTrack=48 HeadsPerCylinder=16 total sectors 12582912 (divisible)
+[664ms] DBG ---- Read prefetch enabled: 8192 bytes
+[665ms] == Opening /CD2 AmigaOS3.2.iso for ID:2 LUN:0
+[666ms] DBG ---- Image file is contiguous, SD card sectors 12593344 to 12745491
+[667ms] ---- Configuring as CD-ROM drive
+[667ms] DBG ---- Read prefetch enabled: 8192 bytes
+[669ms] 
+[669ms] == Platform supports ROM drive up to 2848 kB
+[669ms] DBG ---- ROM drive image not detected
+[669ms]  
+[669ms] === Configured SCSI Devices ===
+[670ms] ID: 1, BlockSize: 512, Type: Fixed, Quirks: Apple, Size: 6291456kB
+[671ms] ID: 2, BlockSize: 2048, Type: Optical, Quirks: Apple, Size: 76074kB, Removable
+[672ms] DBG ---- SCSI accel PIO program 'parity' at offset 28
+[673ms] DBG ---- SCSI accel PIO program 'async_write' at offset 23
+[673ms] DBG ---- SCSI accel PIO program 'sync_write_pacer' at offset 20
+[674ms] DBG ---- SCSI accel PIO program 'read' at offset 14
+[675ms] DBG ---- SCSI accel PIO program 'sync_read_pacer' at offset 11
+[676ms] DBG ---- SCSI accel PIO program 'read_parity' at offset 6
+[676ms] DBG ---- SCSI accel PIO program 'sync_write' at offset 3
+[1176ms] 

@@ -1,0 +1,34 @@
+ALFSpeed 0.3, buffer at $40074390
+ID 1
+   a command without data: 1100 us
+   a 2 KB read: 2600 us
+   reads of 512 KB: 2381 KB/s
+   reads of 128 KB: 2438 KB/s
+   reads of  64 KB: 2381 KB/s
+   reads of  32 KB: 2301 KB/s
+   chip transfers of   512 bytes: 2467 KB/s
+   chip transfers of  1024 bytes: 2560 KB/s
+   chip transfers of  2048 bytes: 2625 KB/s
+   chip transfers of  4096 bytes: 2767 KB/s
+   chip transfers of 16384 bytes: 2694 KB/s
+ID 2
+   a command without data: 1300 us
+   a 2 KB read: 2800 us
+   reads of 512 KB: 2467 KB/s
+   reads of 128 KB: 2438 KB/s
+   reads of  64 KB: 2409 KB/s
+   reads of  32 KB: 2202 KB/s
+   chip transfers of   512 bytes: 2438 KB/s
+   chip transfers of  1024 bytes: 2560 KB/s
+   chip transfers of  2048 bytes: 2694 KB/s
+   chip transfers of  4096 bytes: 2694 KB/s
+   chip transfers of 16384 bytes: 2730 KB/s
+CD0:ADF/Locale.adf, read 64 KB at a time: 2327 KB/s, 67 commands
+CD0:ADF/Locale.adf, read 512 KB at a time: 2471 KB/s, 12 commands
+RAM:, write 64 KB at a time: 1226 KB/s, 3 commands
+RAM:, read 64 KB at a time: 3103 KB/s, 2 commands
+DH0:, write 64 KB at a time: 1072 KB/s, 346 commands
+DH0:, read 64 KB at a time: 1845 KB/s, 237 commands
+DH0:, write 512 KB at a time: 1365 KB/s, 240 commands
+DH0:, read 512 KB at a time: 1988 KB/s, 131 commands
+Done.

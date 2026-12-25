@@ -1,0 +1,278 @@
+Platform: BlueSCSI (Pico2/W)
+FW Version: 2026.08.17-rel Aug 17 2026 16:08:16
+Flash chip size: 4096 kB
+=== Bootloader Log ===
+[0ms] Bootloader version: Aug 17 2026 16:08:02 BlueSCSI
+[0ms] Looking for firmware: BlueSCSI_Pico_2_DaynaPORT*.bin
+[218ms] Bootloader continuing to main firmware
+=== End Bootloader Log ===
+Reclock Pico 2/2W based boards to standardized speed
+Initial Clock set to 150MHz
+Reclocking the MCU to 155MHz
+Setting the SDIO clock to 26MHz
+After reclocking, system reports clock set to 155MHz
+ 
+=== SD Card Info ===
+SD card detected, exFAT volume size: 30555 MB
+SD Name: JB1Q5, MID: 0x1B (Samsung), OID: "SM" (0x53 0x4D)
+-- SpeedGrade = TurboMax
+Speed grade set to TurboMax reclocking system
+Initial Clock set to 155MHz
+Reclocking the MCU to 250MHz
+Setting the SDIO clock to 50MHz
+After reclocking, system reports clock set to 250MHz
+======== Reinitializing BlueSCSI after reclock ========
+[629ms] -- Debug = Yes
+[629ms] 
+[629ms] === Global Config ===
+[630ms] Reading configuration from bluescsi.ini
+[631ms] -- SpeedGrade = TurboMax
+[631ms] 
+[631ms] === Finding images ===
+[660ms] === Finding images in / ===
+[660ms] DBG -- Using block size, 512 from filename: HD1_512.hda
+[661ms] == Opening /HD1_512.hda for ID:1 LUN:0
+[661ms] DBG ---- Image file is contiguous, SD card sectors 10240 to 12593151
+[662ms] ---- Configuring as disk drive
+[663ms] DBG ---- Geometry set from image size: SectorsPerTrack=48 HeadsPerCylinder=16 total sectors 12582912 (divisible)
+[665ms] DBG ---- Read prefetch enabled: 8192 bytes
+[666ms] == Opening /CD2 AmigaOS3.2.iso for ID:2 LUN:0
+[667ms] DBG ---- Image file is contiguous, SD card sectors 12593344 to 12745491
+[668ms] ---- Configuring as CD-ROM drive
+[668ms] DBG ---- Read prefetch enabled: 8192 bytes
+[669ms] 
+[669ms] == Platform supports ROM drive up to 2848 kB
+[670ms] DBG ---- ROM drive image not detected
+[670ms]  
+[670ms] === Configured SCSI Devices ===
+[671ms] ID: 1, BlockSize: 512, Type: Fixed, Quirks: Apple, Size: 6291456kB
+[672ms] ID: 2, BlockSize: 2048, Type: Optical, Quirks: Apple, Size: 76074kB, Removable
+[673ms] DBG ---- SCSI accel PIO program 'parity' at offset 28
+[674ms] DBG ---- SCSI accel PIO program 'async_write' at offset 23
+[674ms] DBG ---- SCSI accel PIO program 'sync_write_pacer' at offset 20
+[675ms] DBG ---- SCSI accel PIO program 'read' at offset 14
+[676ms] DBG ---- SCSI accel PIO program 'sync_read_pacer' at offset 11
+[676ms] DBG ---- SCSI accel PIO program 'read_parity' at offset 6
+[677ms] DBG ---- SCSI accel PIO program 'sync_write' at offset 3
+[1177ms] 
+[1215ms] ID: 2, Eject button: #1
+[1215ms] DBG No removable media found for 2 eject buttons, skipping.
+[1715ms] DBG Waiting for USB enumeration to enter Card Reader mode.
+[2815ms] DBG Waiting for USB enumeration timed out after 1000ms.
+[2815ms] DBG -- Try increasing 'USBMassStorageWaitPeriod' in the bluescsi.ini
+[2816ms] Clock set to: 250MHz
+[2816ms] Initialization complete!
+[2817ms] Disabling status LED
+[2818ms] DBG ---- SCSI accel PIO program 'parity' at offset 28
+[2819ms] DBG ---- SCSI accel PIO program 'async_write' at offset 23
+[2819ms] DBG ---- SCSI accel PIO program 'sync_write_pacer' at offset 20
+[2820ms] DBG ---- SCSI accel PIO program 'read' at offset 14
+[2821ms] DBG ---- SCSI accel PIO program 'sync_read_pacer' at offset 11
+[2821ms] DBG ---- SCSI accel PIO program 'read_parity' at offset 6
+[2822ms] DBG ---- SCSI accel PIO program 'sync_write' at offset 3
+[2844ms] INFO: Pico Voltage: 3.326V.
+[11428ms] DBG BUS RESET
+[11429ms] DBG ---- SCSI accel PIO program 'parity' at offset 28
+[11429ms] DBG ---- SCSI accel PIO program 'async_write' at offset 23
+[11430ms] DBG ---- SCSI accel PIO program 'sync_write_pacer' at offset 20
+[11431ms] DBG ---- SCSI accel PIO program 'read' at offset 14
+[11431ms] DBG ---- SCSI accel PIO program 'sync_read_pacer' at offset 11
+[11432ms] DBG ---- SCSI accel PIO program 'read_parity' at offset 6
+[11433ms] DBG ---- SCSI accel PIO program 'sync_write' at offset 3
+[11666ms] DBG -- BUS_BUSY
+[11666ms] DBG -- BUS_FREE
+[11903ms] DBG -- BUS_BUSY
+[11903ms] DBG -- BUS_FREE
+[12139ms] DBG -- BUS_BUSY
+[12139ms] DBG -- BUS_FREE
+[13563ms] DBG -- BUS_BUSY
+[13563ms] DBG -- BUS_FREE
+[13800ms] DBG -- BUS_BUSY
+[13800ms] DBG -- BUS_FREE
+[14037ms] DBG -- BUS_BUSY
+[14037ms] DBG -- BUS_FREE
+[14274ms] DBG -- BUS_BUSY
+[14274ms] DBG -- BUS_FREE
+[14511ms] DBG -- BUS_BUSY
+[14511ms] DBG -- BUS_FREE
+[14748ms] DBG -- BUS_BUSY
+[14748ms] DBG -- BUS_FREE
+[15221ms] DBG -- BUS_BUSY
+[15221ms] DBG -- BUS_FREE
+[15695ms] DBG -- BUS_BUSY
+[15695ms] DBG -- BUS_FREE
+[15931ms] DBG -- BUS_BUSY
+[15931ms] DBG -- BUS_FREE
+[16168ms] DBG -- BUS_BUSY
+[16168ms] DBG -- BUS_FREE
+[16405ms] DBG -- BUS_BUSY
+[16405ms] DBG -- BUS_FREE
+[16879ms] DBG -- BUS_BUSY
+[16879ms] DBG -- BUS_FREE
+[17115ms] DBG -- BUS_BUSY
+[17115ms] DBG -- BUS_FREE
+[17352ms] DBG -- BUS_BUSY
+[17352ms] DBG -- BUS_FREE
+[17589ms] DBG -- BUS_BUSY
+[17589ms] DBG -- BUS_FREE
+[17825ms] DBG -- BUS_BUSY
+[17825ms] DBG -- BUS_FREE
+[18062ms] DBG -- BUS_BUSY
+[18062ms] DBG -- BUS_FREE
+[18299ms] DBG -- BUS_BUSY
+[18299ms] DBG -- BUS_FREE
+[19246ms] DBG -- BUS_BUSY
+[19246ms] DBG -- BUS_FREE
+[19483ms] DBG -- BUS_BUSY
+[19483ms] DBG -- BUS_FREE
+[19956ms] DBG -- BUS_BUSY
+[19956ms] DBG -- BUS_FREE
+[20906ms] DBG -- BUS_BUSY
+[20906ms] DBG -- BUS_FREE
+[21143ms] DBG -- BUS_BUSY
+[21143ms] DBG -- BUS_FREE
+[21616ms] DBG -- BUS_BUSY
+[21616ms] DBG -- BUS_FREE
+[21853ms] DBG -- BUS_BUSY
+[21853ms] DBG -- BUS_FREE
+[22090ms] DBG -- BUS_BUSY
+[22090ms] DBG -- BUS_FREE
+[22327ms] DBG -- BUS_BUSY
+[22327ms] DBG -- BUS_FREE
+[22564ms] DBG -- BUS_BUSY
+[22564ms] DBG -- BUS_FREE
+[23037ms] DBG -- BUS_BUSY
+[23037ms] DBG -- BUS_FREE
+[23748ms] DBG -- BUS_BUSY
+[23748ms] DBG -- BUS_FREE
+[24221ms] DBG -- BUS_BUSY
+[24221ms] DBG -- BUS_FREE
+[24694ms] DBG -- BUS_BUSY
+[24694ms] DBG -- BUS_FREE
+[24932ms] DBG -- BUS_BUSY
+[24932ms] DBG -- BUS_FREE
+[25168ms] DBG -- BUS_BUSY
+[25168ms] DBG -- BUS_FREE
+[25878ms] DBG -- BUS_BUSY
+[25878ms] DBG -- BUS_FREE
+[26115ms] DBG -- BUS_BUSY
+[26115ms] DBG -- BUS_FREE
+[26588ms] DBG -- BUS_BUSY
+[26588ms] DBG -- BUS_FREE
+[26825ms] DBG -- BUS_BUSY
+[26825ms] DBG -- BUS_FREE
+[27062ms] DBG -- BUS_BUSY
+[27062ms] DBG -- BUS_FREE
+[27298ms] DBG -- BUS_BUSY
+[27298ms] DBG -- BUS_FREE
+[27536ms] DBG -- BUS_BUSY
+[27536ms] DBG -- BUS_FREE
+[27772ms] DBG -- BUS_BUSY
+[27772ms] DBG -- BUS_FREE
+[28246ms] DBG -- BUS_BUSY
+[28246ms] DBG -- BUS_FREE
+[28720ms] DBG -- BUS_BUSY
+[28720ms] DBG -- BUS_FREE
+[29432ms] DBG -- BUS_BUSY
+[29432ms] DBG -- BUS_FREE
+[29669ms] DBG -- BUS_BUSY
+[29669ms] DBG -- BUS_FREE
+[29906ms] DBG -- BUS_BUSY
+[29906ms] DBG -- BUS_FREE
+[30380ms] DBG -- BUS_BUSY
+[30380ms] DBG -- BUS_FREE
+[30617ms] DBG -- BUS_BUSY
+[30617ms] DBG -- BUS_FREE
+[30853ms] DBG -- BUS_BUSY
+[30853ms] DBG -- BUS_FREE
+[31090ms] DBG -- BUS_BUSY
+[31090ms] DBG -- BUS_FREE
+[31327ms] DBG -- BUS_BUSY
+[31327ms] DBG -- BUS_FREE
+[31564ms] DBG -- BUS_BUSY
+[31564ms] DBG -- BUS_FREE
+[31800ms] DBG -- BUS_BUSY
+[31800ms] DBG -- BUS_FREE
+[32747ms] DBG -- BUS_BUSY
+[32747ms] DBG -- BUS_FREE
+[33458ms] DBG -- BUS_BUSY
+[33458ms] DBG -- BUS_FREE
+[33931ms] DBG -- BUS_BUSY
+[33931ms] DBG -- BUS_FREE
+[34641ms] DBG -- BUS_BUSY
+[34641ms] DBG -- BUS_FREE
+[34878ms] DBG -- BUS_BUSY
+[34878ms] DBG -- BUS_FREE
+[35351ms] DBG -- BUS_BUSY
+[35351ms] DBG -- BUS_FREE
+[35591ms] DBG -- BUS_BUSY
+[35591ms] DBG -- BUS_FREE
+[35831ms] DBG ---- SELECTION: 2
+[35832ms] DBG ---- COMMAND: 0x00 (TestUnitReady)
+[35832ms] DBG ------ OUT: 0x00 0x00 0x00 0x00 0x00 0x00 
+[35833ms] DBG BlueSCSI Toolbox enabled = enabled
+[35833ms] DBG ---- STATUS: 0 GOOD
+[35845ms] DBG ---- MESSAGE_IN
+[35845ms] DBG ------ IN: 0x00 
+[35846ms] DBG -- BUS_FREE
+[35847ms] DBG -- BUS_BUSY
+[35847ms] DBG ---- SELECTION: 2
+[35848ms] DBG ---- COMMAND: 0x00 (TestUnitReady)
+[35848ms] DBG ------ OUT: 0x00 0x00 0x00 0x00 0x00 0x00 
+[35849ms] DBG ---- STATUS: 0 GOOD
+[35858ms] DBG ---- MESSAGE_IN
+[35858ms] DBG ------ IN: 0x00 
+[35859ms] DBG -- BUS_FREE
+[35859ms] DBG -- BUS_BUSY
+[35860ms] DBG ---- SELECTION: 2
+[35861ms] DBG ---- MESSAGE_OUT
+[35861ms] DBG ------ OUT: 0xC0 
+[35861ms] DBG ---- COMMAND: 0x00 (TestUnitReady)
+[35862ms] DBG ------ OUT: 0x00 0x00 0x00 0x00 0x00 0x00 
+[35862ms] DBG ---- STATUS: 0 GOOD
+[35876ms] DBG ---- MESSAGE_IN
+[35876ms] DBG ------ IN: 0x00 
+[35877ms] DBG -- BUS_FREE
+[35878ms] DBG ---- SELECTION: 2
+[35878ms] DBG ---- MESSAGE_OUT
+[35878ms] DBG ------ OUT: 0xC0 
+[35879ms] DBG ---- COMMAND: 0x10 (WriteFilemarks)
+[35879ms] DBG ------ OUT: 0x10 0x00 0x00 0x00 0x04 0x00 
+[35880ms] DBG ---- STATUS: 2 CHECK_CONDITION, sense code 0x05, asc 0x00002000
+[35894ms] DBG ---- MESSAGE_IN
+[35894ms] DBG ---- MESSAGE_OUT
+[50817ms] --------------
+[50817ms] WATCHDOG TIMEOUT, attempting bus reset
+[50818ms] Platform: BlueSCSI
+[50818ms] FW Version: 2026.08.17-rel Aug 17 2026 16:08:16
+[50818ms] GPIO states: out 0x16E8FDFD oe 0x0AD78E00 in 0x06E9F9FF
+[50819ms] scsiDev.cdb: 0x10 0x00 0x00 0x00 0x04 0x00 0x00 0x00 0x00 0x00 0x00 0x00 
+[50820ms] scsiDev.phase: 7
+[50820ms] SCSI DMA state: IDLE
+[50821ms] Current buffer: 0x00000000/0x00000000, next 0x00000000 bytes
+[50821ms] SyncOffset: 0 SyncPeriod 0
+[50822ms] PIO Parity SM: tx_fifo 0, rx_fifo 0, pc 6, instr 0x000060C8
+[50822ms] PIO Data SM: tx_fifo 0, rx_fifo 0, pc 14, instr 0x000090A0
+[50823ms] PIO Sync SM: tx_fifo 0, rx_fifo 0, pc 0, instr 0x00000000
+[50824ms] DMA CH A: ctrl: 0x000AC041 count: 0x00000000
+[50824ms] DMA CH B: ctrl: 0x007F0007 count: 0x00000000
+[50825ms] DMA CH C: ctrl: 0x000D000B count: 0x00000000
+[50825ms] DMA CH D: ctrl: 0x00052009 count: 0x00000000
+[50826ms] GPIO states: 0x06E9F9FF
+[50826ms] STACK 0x20081DF8:    0x20081E78 0x2004C948 0x00000000 0x20052ACC
+[50827ms] STACK 0x20081E08:    0x2004CB4C 0x0000000C 0x00000000 0x2004C948
+[50828ms] STACK 0x20081E18:    0x00000000 0x00000000 0x400E0014 0x43280035
+[50829ms] STACK 0x20081E28:    0x00000000 0x10000000 0x62707361 0xFFFFFFE9
+[50829ms] STACK 0x20081E38:    0x20034BA5 0x2004C948 0x00000000 0xD0000000
+[50830ms] STACK 0x20081E48:    0x001F6800 0x20021619 0x2001BE14 0x69100000
+[50831ms] STACK 0x20081E58:    0x2004D39C 0x20081EA7 0x00000001 0x2005A9BB
+[50832ms] STACK 0x20081E68:    0x400E0014 0x2004C948 0x00000003 0x2004C948
+[50832ms] DBG ------ OUT: 0x00 
+[50834ms] DBG -- BUS_FREE
+[50851ms] DBG ---- SCSI accel PIO program 'parity' at offset 28
+[50851ms] DBG ---- SCSI accel PIO program 'async_write' at offset 23
+[50852ms] DBG ---- SCSI accel PIO program 'sync_write_pacer' at offset 20
+[50853ms] DBG ---- SCSI accel PIO program 'read' at offset 14
+[50853ms] DBG ---- SCSI accel PIO program 'sync_read_pacer' at offset 11
+[50854ms] DBG ---- SCSI accel PIO program 'read_parity' at offset 6
+[50855ms] DBG ---- SCSI accel PIO program 'sync_write' at offset 3

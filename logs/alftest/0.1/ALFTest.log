@@ -1,0 +1,14 @@
+---- ALFTest, exec 47.111, CPU flags $7, free chip 894 KB, fast 65168 KB
+alfscsi.device 0.1 (23.12.2026) ALF 232C SCSI, READ ONLY
+Board $E90000, card ID 7, parity on, INT6, 53C94 OK
+
+0    PLEXTOR CD-ROM PX-40TS    type 5
+     ISO 9660, system "CDTV", volume "AmigaOS3.2CD"
+     38037 blocks of 2048 bytes, 74 MB
+     (reading from block 0)
+     block 0: reads agree, 2275 KB/s
+     (reading from block 37525)
+     block 37525: reads agree, 2226 KB/s
+
+110 commands, 8744 blocks, 65948 single bytes, 43 sleeps, 0 errors, 1 bus resets
+RESULT: OK

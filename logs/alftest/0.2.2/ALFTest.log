@@ -1,0 +1,20 @@
+---- ALFTest, exec 47.111, CPU flags $7, free chip 894 KB, fast 65168 KB
+alfscsi.device 0.2 (23.12.2026) ALF 232C SCSI
+Board $E90000, card ID 7, parity on, INT6, 53C94 OK
+
+1    QUANTUM BlueSCSI Pico     type 0
+     12582912 blocks of 512 bytes, 6144 MB
+     (reading from block 0)
+     block 0: reads agree, 2438 KB/s
+     (reading from block 12580864)
+     block 12580864: reads agree, 2381 KB/s
+2    BlueSCSICD-ROM CDU-55S    type 5
+     ISO 9660, system "CDTV", volume "AmigaOS3.2CD"
+     38037 blocks of 2048 bytes, 74 MB
+     (reading from block 0)
+     block 0: reads agree, 2438 KB/s
+     (reading from block 37525)
+     block 37525: reads agree, 2381 KB/s
+
+98 commands, 16947 blocks, 131252 single bytes, 163 sleeps, 0 errors, 1 bus resets
+RESULT: OK
