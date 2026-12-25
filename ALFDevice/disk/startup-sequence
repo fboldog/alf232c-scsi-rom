@@ -1,0 +1,10 @@
+FailAt 21
+ALFLoad
+If WARN
+  ALFTest LOG SYS:ALFTest.log
+  Echo ""
+  Echo "To boot from hard disk or CD: take this disk out, press Ctrl-Amiga-Amiga."
+  Echo "Speed test, writes a 4 MB file to DH0: and deletes it:"
+  Echo "  ALFSpeed CD0:ADF/Locale.adf DH0: LOG SYS:ALFSpeed.log"
+  Echo "Switch off to go back to the card's own driver."
+EndIf
