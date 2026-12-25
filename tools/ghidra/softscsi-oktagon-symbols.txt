@@ -1,0 +1,34 @@
+ba DevInit find the board, build the device name, set up the chip
+3f0 InitFunc
+408 FindBoard expansion.library product 5, clears CDB_CONFIGME
+468 VBlankServer tick counter
+470 PortsServer INT2: read status and interrupt registers, signal the task
+4c8 DevOpen
+542 DevClose
+5a6 DevExpunge
+5cc DevNull
+5d0 DevBeginIO
+656 DevAbortIO
+65a CreateUnit
+85c FreeUnit
+86e DriverTask command queue, disconnect and reselection
+dac RunCommand select, then follow the bus phases
+1436 SelectionTimeout
+14e4 AutoSense
+158e WaitTicks
+159c UnitReady
+15fa DoScsiCmd
+16b6 LoadConfig read and check the EEPROM
+18a4 EepromRead
+191e EepromWrite
+1996 I2cStartHigh
+199a I2cStart
+19b0 I2cStop
+19c6 I2cReadByte
+1a0a I2cWriteByte
+1a44 I2cDelay
+1a74 AddToResource
+1af0 CreatePort
+1b6c DeletePort
+1b98 CreateExtIO
+1bc8 DeleteExtIO

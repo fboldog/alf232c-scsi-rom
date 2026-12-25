@@ -1,0 +1,55 @@
+e9025c DevInit resident init: check name checksum, MakeLibrary, start ALF.device.task, AddDevice
+e904d8 DevOpen D0=unit (board*100+LUN*10+ID), D1=flags
+e90656 FindOrAddUnit
+e906ba CreateUnit probe drive: TUR, INQUIRY, start motor, READ CAPACITY, read RDSK
+e90838 DevClose
+e9089e ReleaseUnit
+e908d2 FreeUnit
+e908e8 DevExpunge only checks the name checksum, never unloads
+e90932 DevNull
+e90936 DevAbortIO always returns -3
+e9093a DevBeginIO commands >= 28 go straight to SoftSCSI
+e90a86 Cmd_Invalid
+e90a8e Cmd_Reset
+e90aba Cmd_Read
+e90adc Cmd_Write
+e90b16 Cmd_Update
+e90b20 Cmd_Clear
+e90b2a Cmd_Stop
+e90b90 Cmd_Start
+e90ba2 Cmd_Flush
+e90baa Td_Motor
+e90c1e Td_Seek
+e90d24 Td_Format plain write
+e90d42 Td_Remove
+e90d50 Td_ChangeNum
+e90d5e Td_ChangeState
+e90d7e Td_ProtStatus MODE SENSE, write protect bit
+e90e64 Td_RawRead
+e90e68 Td_RawWrite
+e90e6c Td_GetDriveType always 1
+e90e78 Td_GetNumTracks READ CAPACITY / 11
+e90f50 Td_AddChangeInt
+e90f84 Td_RemChangeInt
+e90fac RawEasterEgg writes a joke to io_Data and its length to absolute address $20
+e91004 TouchUnit reset idle timer, restart a parked drive
+e91038 StopIdleDrive
+e91072 ReadWrite10 READ(10)/WRITE(10)
+e91130 ReadWrite6 READ(6)/WRITE(6), up to 256 blocks per command
+e9127e StartStopUnit
+e912ee InitLockedList
+e9130c LockList
+e9131a UnlockList
+e91328 AlfTask once a second: auto-park and disk change polling
+e91402 PollDiskChange
+e91444 SignalChange
+e91488 ScsiInquiry
+e914d2 ReadRDSK reads block 0 only
+e91534 ScsiStop
+e91542 ScsiStart
+e91550 ScsiTestUnitReady
+e915a2 ScsiReadCapacity
+e915f4 DoScsiCmd
+e9167c SendRdbFlags private command 34
+e916fc ChecksumRDSK
+e91720 GetSoftScsiResource

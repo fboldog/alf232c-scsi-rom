@@ -1,0 +1,162 @@
+# Symbols for the whole 32 KB ROM (dump/board0.rom) at $E90000.
+# "=" marks data: a label for the listing only.
+=e90000 AutoconfigNibbles
+=e90080 DiagArea copied to RAM by expansion.library ($80 bytes)
+e9008e DiagPoint fix the RAM copy of the resident tag
+e900b8 BootPoint start dos.library
+=e900ce Resident_ALF3
+e90182 Alf3Init SoftSCSI, then ALF.device, then MountALF
+e901a4 AlfReturnError
+=e901a8 Resident_ALFdevice
+e9025c DevInit resident init: check name checksum, MakeLibrary, start ALF.device.task, AddDevice
+=e9044a Str_ALF
+=e9048c DevFuncTable
+e904b8 DevInitFunc
+e904d8 DevOpen D0=unit (board*100+LUN*10+ID), D1=flags
+e90656 FindOrAddUnit
+e906ba CreateUnit probe drive: TUR, INQUIRY, start motor, READ CAPACITY, read RDSK
+e90838 DevClose
+e9089e ReleaseUnit
+e908d2 FreeUnit
+e908e8 DevExpunge only checks the name checksum, never unloads
+e90932 DevNull
+e90936 DevAbortIO always returns -3
+e9093a DevBeginIO commands >= 28 go straight to SoftSCSI
+e90a86 Cmd_Invalid
+e90a8e Cmd_Reset
+e90aba Cmd_Read
+e90adc Cmd_Write
+e90b16 Cmd_Update
+e90b20 Cmd_Clear
+e90b2a Cmd_Stop
+e90b90 Cmd_Start
+e90ba2 Cmd_Flush
+e90baa Td_Motor
+e90c1e Td_Seek
+e90d24 Td_Format plain write
+e90d42 Td_Remove
+e90d50 Td_ChangeNum
+e90d5e Td_ChangeState
+e90d7e Td_ProtStatus MODE SENSE, write protect bit
+e90e64 Td_RawRead
+e90e68 Td_RawWrite
+e90e6c Td_GetDriveType always 1
+e90e78 Td_GetNumTracks READ CAPACITY / 11
+e90f50 Td_AddChangeInt
+e90f84 Td_RemChangeInt
+e90fac RawEasterEgg writes a joke to io_Data and its length to absolute address $20
+e91004 TouchUnit reset idle timer, restart a parked drive
+e91038 StopIdleDrive
+e91072 ReadWrite10 READ(10)/WRITE(10)
+e91130 ReadWrite6 READ(6)/WRITE(6), up to 256 blocks per command
+e9127e StartStopUnit
+e912ee InitLockedList
+e9130c LockList
+e9131a UnlockList
+e91328 AlfTask once a second: auto-park and disk change polling
+e91402 PollDiskChange
+e91444 SignalChange
+e91488 ScsiInquiry
+e914d2 ReadRDSK reads block 0 only
+e91534 ScsiStop
+e91542 ScsiStart
+e91550 ScsiTestUnitReady
+e915a2 ScsiReadCapacity
+e915f4 DoScsiCmd
+e9167c SendRdbFlags private command 34
+e916fc ChecksumRDSK
+e91720 AlfReturnError2
+=e91724 Resident_SoftSCSI
+e917d8 Soft_Init find the board, build the name, set up the 53C94
+=e91ac0 Soft_FuncTable
+=e91aec Str_soft
+e91b14 Soft_InitFunc
+e91b2c Soft_FindBoard manufacturer 2049 product 3, clears CDB_CONFIGME
+=e91b7a Str_expansion
+e91b8c Soft_VBlankServer tick counter
+e91b94 Soft_ChipServer INT2 or INT6: read status and interrupt registers, signal the task
+e91bee Soft_Open units 0-77
+e91c68 Soft_Close
+e91ccc Soft_Expunge
+e91d30 Soft_Null
+e91d34 Soft_BeginIO accepts commands 1, 28 and 34 only
+e91d98 Soft_AbortIO always returns -3
+e91d9c Soft_CreateUnit check ID and LUN, wait for the first drive, TEST UNIT READY
+e91ecc Soft_FreeUnit
+e91ede Soft_DriverTask command queue, disconnect and reselection
+=e920f2 Alert_BusError
+=e92196 Soft_Reset command 1: reset the SCSI bus
+e9225c Soft_RunCommand select, then follow the bus phases
+=e92698 Alert_PhaseError
+=e92718 Soft_RunCommandEnd error and completion paths
+e927cc Soft_AutoSense
+e92876 Soft_UnitReady
+=e9287e Cdb_TestUnitReady
+e92884 Soft_Scsi6 send a 6-byte command, return error and sense key
+e928d4 Soft_DoScsiCmd
+e92990 Soft_InitResident
+=e929a2 Resident_MountALF
+e92a46 Mount_Init scan boards 0-7, IDs 0-7, LUNs 0-7
+=e92bf2 Str_ALFdevice
+e92bfe Mount_CompareOwner
+e92c10 Mount_Unit read RDSK, load file systems, mount partitions
+e92cd6 Mount_FileSystem skipped if the DosType is already known
+e92d60 Mount_MakeParmPacket
+e92dc4 Mount_FreeParmPacket
+e92dd6 Mount_Partition owner check, then MakeDosNode
+=e92eae Str_expansion2
+e92ec0 Mount_CompareBstr
+e92ed4 Mount_FindDosName
+e92f22 Mount_FindBootNode
+e92f62 Mount_NameInUse
+e92f8c Mount_AddNode AddDosNode, or a boot node before DOS is started
+e9300a Mount_MakeConfigDev fake board for the boot node
+=e9303a DiagArea_BootALF
+e93048 BootAlfPoint
+=e9305e Str_BootALF
+e93072 Mount_CheckBlock checksum and ID
+e93096 Mount_LoadBlock
+e930c6 Mount_FreeBlock
+e930d4 Mount_ReadBlock
+e930f4 FsRes_Find
+e9312a FsRes_AddDefault
+e93178 FsRes_AddEntry
+=e93210 Str_FileSystemResource
+e93224 Mount_LoadSegBlocks
+e9327e Mount_LsegRead
+e932f4 LogIn_Main jumpers, F1 key, login window
+=e93454 Str_keyboard
+e93464 LogIn_Window
+=e93858 LogIn_Data strings, colours, window structures, picture
+e9482e LogIn_Message
+e9485c LogIn_WaitGadget
+e948aa LogIn_CloseWindow
+e948e4 LogIn_CopyToChip
+e94910 LogIn_GetResource
+e9493c LogIn_CreateResource
+e949ac LogIn_AllocHigh
+e94a16 LogIn_KeepAfterReset KickMemPtr, KickTagPtr
+e94a56 LogIn_FindBoard products 3-15
+=e94aa4 Str_expansion3
+=e94ab6 LogIn_ResourceTemplate
+e94b10 LogIn_ResourceInit
+=e94b1a Str_LogIn
+e94b5a LoadSegFromReader
+e94d3e LoadSeg_ReadLong
+e94d5c LoadSeg_ReadName
+e94d86 LoadSeg_AllocHunk
+e94db2 FreeSegList
+=e94dd2 Pad1
+e94dd8 AllocHigh
+e94e46 DosRead
+e94e58 ExecFreeMem
+e94e66 UnLoadSegList
+e94e70 LoadSegFile
+=e94ec8 Str_dos
+e94ed6 SoftScsiResource_Add find or create SoftSCSI.resource, take a free slot
+=e94f36 Str_SoftSCSIresource
+e94f48 CreatePort
+e94fcc DeletePort
+e95006 CreateExtIO
+e95040 DeleteExtIO
+=e95066 Unused $FF to the end
