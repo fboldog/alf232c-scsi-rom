@@ -19,6 +19,14 @@ from real EPROMs.** The logs are in [logs](../logs).
 
 Not there: disconnection, synchronous transfer, more than one command at a time.
 
+## The boot menu
+
+Hold the **right mouse button** during a restart. The menu lists the devices with their
+partitions, and the driver's state below them. "Boot from" chooses the partition or CD
+to boot, and "Skip card this boot" leaves the card's partitions out for one boot.
+
+![The boot menu, in Amiberry: a disk with three partitions and the AmigaOS 3.2 CD](../images/bootmenu.png)
+
 ## Trying it, without burning anything
 
 `ALFLoad` puts the new ROM in chip memory and restarts the Amiga with it. The
