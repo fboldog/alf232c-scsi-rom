@@ -1,4 +1,4 @@
-# New driver and boot ROM for the ALF 232C SCSI card
+# Modern boot ROM and driver for the ALF 232C SCSI card
 
 `alfscsi.device` replaces the ROM of the BSC / Elaborate Bytes **A.L.F. 3 (ALF 232C)**,
 a Zorro II SCSI card for the Amiga with an NCR 53C94. You can try it from a floppy
