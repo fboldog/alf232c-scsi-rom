@@ -1,0 +1,19 @@
+# Copyrighted: the card's ROM, what was made from it, Amiga disks and ROMs
+/dump/
+/eprom/
+/decompiled/
+*.adf
+*.bin
+*.rom
+*.hdf
+*.hda
+*.iso
+
+# Local files of coding assistants, partly generated
+/.agents/
+/.claude/
+/.gortex/
+/AGENTS.md
+/CLAUDE.md
+
+__pycache__/
